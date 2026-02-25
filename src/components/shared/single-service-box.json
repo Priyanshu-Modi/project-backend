@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_single_service_boxes",
+  "info": {
+    "displayName": "singleServiceBox"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "descripiton": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

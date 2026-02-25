@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_sections_partners_communities",
+  "info": {
+    "displayName": "partnersCommunity"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "partnerList": {
+      "type": "component",
+      "component": "shared.partner-list",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

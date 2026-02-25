@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_sections_service_lists",
+  "info": {
+    "displayName": "serviceList"
+  },
+  "options": {},
+  "attributes": {
+    "singleServiceBox": {
+      "type": "component",
+      "component": "shared.single-service-box",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

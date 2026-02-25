@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_sections_why_chooses",
+  "info": {
+    "displayName": "whyChoose"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "cta": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    },
+    "whyFeatureCard": {
+      "type": "component",
+      "component": "shared.why-feature-card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

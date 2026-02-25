@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_sections_insurance_contents",
+  "info": {
+    "displayName": "insuranceContent"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  },
+  "config": {}
+}

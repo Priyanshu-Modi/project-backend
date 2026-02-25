@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_sections_welcome_secs",
+  "info": {
+    "displayName": "welcomeSec"
+  },
+  "options": {},
+  "attributes": {
+    "subtitle": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description3": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

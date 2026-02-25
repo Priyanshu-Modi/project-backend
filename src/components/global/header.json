@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_global_headers",
+  "info": {
+    "displayName": "header"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "component",
+      "component": "shared.logo",
+      "repeatable": false
+    },
+    "navItems": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": true
+    },
+    "number": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    },
+    "cta": {
+      "type": "component",
+      "component": "shared.link",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

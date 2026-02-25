@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_partner_lists",
+  "info": {
+    "displayName": "partnerList"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

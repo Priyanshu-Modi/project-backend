@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_why_feature_cards",
+  "info": {
+    "displayName": "whyFeatureCard"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

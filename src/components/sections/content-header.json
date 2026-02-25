@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_sections_content_headers",
+  "info": {
+    "displayName": "contentHeader"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}
