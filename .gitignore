@@ -133,7 +133,7 @@ build
 
 # Strapi cache (VERY IMPORTANT)
 .cache
-.tmp
+# .tmp
 
 # Local database (if using SQLite)
 database/*.db
